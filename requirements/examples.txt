@@ -8,8 +8,9 @@ flask-socketio==5.7.2
 httpx2==2.18.1
 # The quickstart calls the server with jsonrpcclient and requests.
 jsonrpcclient==4.2.1
-# The FAQ's orjson example.
-orjson==3.13.0
+# The FAQ's orjson example. Held on 3.11.9: 3.12.0 and 3.13.0 have a heap
+# overflow in dumps (GHSA-gxwc-9pfr-x84p) with no fixed release yet.
+orjson==3.11.9
 python-socketio[client]==5.20.0
 pyzmq==27.3.0
 requests==2.34.2
