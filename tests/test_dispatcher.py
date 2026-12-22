@@ -235,7 +235,8 @@ def test_call_raising_exception_is_logged(caplog: pytest.LogCaptureFixture) -> N
     (record,) = caplog.records
     assert record.name == "jsonrpcserver.dispatcher"
     assert record.getMessage() == "Method 'ping' raised an exception"
-    assert record.exc_info is not None
+    assert isinstance(record.exc_info, tuple)
+    assert isinstance(record.exc_info[1], ValueError)
     assert str(record.exc_info[1]) == "secret detail"
 
 
