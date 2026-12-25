@@ -4,4 +4,4 @@ pyright==1.1.414
 pytest==9.2.0
 pytest-asyncio==1.5.0
 ruff==0.17.8
-types-jsonschema==4.26.0.20261006
+types-jsonschema==4.26.0.20261220
